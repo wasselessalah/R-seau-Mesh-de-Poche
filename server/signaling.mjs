@@ -1,5 +1,5 @@
-const { Server } = require("socket.io");
-const http = require("http");
+import { Server } from "socket.io";
+import http from "http";
 
 const PORT = process.env.SIGNALING_PORT || 3001;
 const server = http.createServer();

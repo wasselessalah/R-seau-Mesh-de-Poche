@@ -2,6 +2,19 @@
 
 A decentralized, peer-to-peer mesh network communication system built with WebRTC and Next.js. This application enables resilient, offline-capable communication through automatic message routing and network topology visualization.
 
+## 🔗 Quick Access & Documentation
+
+### 🚀 Production & Dev Links
+- 🌐 **Tactical Dashboard**: [http://localhost:3000](http://localhost:3000) (or 3001/3002)
+- 📡 **Signaling Hub**: [http://localhost:3001](http://localhost:3001)
+
+### 📄 Project Artifacts
+- 🏗️ **[Implementation Plan](file:///home/wassel/.gemini/antigravity/brain/18a4d8e2-78d0-4c25-9831-ac7d019078dc/implementation_plan.md)**: Technical architecture and design decisions
+- ✅ **[Task Checklist](file:///home/wassel/.gemini/antigravity/brain/18a4d8e2-78d0-4c25-9831-ac7d019078dc/task.md)**: Development progress and verification steps
+- 📜 **[Final Walkthrough](file:///home/wassel/.gemini/antigravity/brain/18a4d8e2-78d0-4c25-9831-ac7d019078dc/walkthrough.md)**: Feature overview and verification results
+
+---
+
 ## ✨ Features
 
 ### Core Capabilities

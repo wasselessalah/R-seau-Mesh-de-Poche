@@ -1,7 +1,7 @@
 import { useEffect, useState, useCallback, useRef } from 'react';
 import { WebRTCManager } from '@/lib/webrtc-manager';
 import { MeshEngine } from '@/lib/mesh-engine';
-import { MeshMessage, MeshStats, PeerInfo } from '@/types/mesh';
+import { MeshMessage, MeshStats } from '@/types/mesh';
 import { db } from '@/lib/storage';
 
 const SIGNALING_URL = process.env.NEXT_PUBLIC_SIGNALING_URL || 'http://localhost:3001';

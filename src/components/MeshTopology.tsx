@@ -16,8 +16,8 @@ export const MeshTopology: React.FC<MeshTopologyProps> = ({ peers, myId }) => {
 
     const nodes = [
         { id: myId || 'me', x: centerX, y: centerY, label: 'YOU' },
-        ...peers.map((peer, i) => {
-            const angle = (i / peers.length) * 2 * Math.PI;
+        ...peers.map((peer, _) => {
+            const angle = (_ / peers.length) * 2 * Math.PI;
             return {
                 id: peer,
                 x: centerX + radius * Math.cos(angle),
