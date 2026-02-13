@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #1A1A1A;
+  --color-foreground: #FFFFFF;
+
+  --color-alert: #FF4500;
+  --color-warning: #FFD700;
+  --color-success: #32CD32;
+  --color-info: #00BFFF;
+
+  --color-charcoal: #1A1A1A;
+  --color-tactical-gray: #2D2D2D;
+  --color-tactical-border: #404040;
+
+  --font-mono: "JetBrains Mono", "Roboto Mono", monospace;
+
+  --radius-tactical: 2px;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-mono antialiased;
+  }
+}
+
+@layer components {
+  .btn-tactical {
+    @apply px-4 py-2 border-2 border-tactical-border bg-tactical-gray hover:bg-tactical-border transition-colors uppercase tracking-wider font-bold;
+  }
+
+  .btn-emergency {
+    @apply px-4 py-2 border-2 border-alert bg-alert/20 text-alert hover:bg-alert hover:text-white transition-all uppercase tracking-widest font-black text-lg;
+  }
+
+  .panel-tactical {
+    @apply bg-tactical-gray border-2 border-tactical-border p-4 shadow-2xl;
+  }
+}
